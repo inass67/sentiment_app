@@ -1,0 +1,6 @@
+# Les interfaces utilisent la clé d'API : ne pas les exposer au réseau local.
+[server]
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
